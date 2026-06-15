@@ -1,0 +1,14 @@
+{
+  "name": "MindPulse AI",
+  "description": "Real-time AI emotional well-being monitoring system using multimodal fusion of facial expressions, voice analysis, and sentiment detection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Emotion Tracking",
+    "Stress Analysis",
+    "Real-time Dashboard",
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
